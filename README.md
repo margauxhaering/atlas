@@ -2,14 +2,13 @@
 #### [Haering Margaux](https://orcid.org/0009-0002-8755-5852), [Ganot Philippe](https://orcid.org/0000-0003-1743-9709), [Zoccola Didier](https://orcid.org/0000-0002-1524-8098), [Tambutté Eric](https://orcid.org/0000-0002-1419-3785) & [Venn Alex](https://orcid.org/0000-0003-0544-0884)
 ---
 
-Scripts and supplementaries for the paper [blabla]().
+Scripts and supplementaries for the paper [to come]().
 </br>Supplementary atlas available at : https://margauxhaering.github.io/atlas/atlas
 </br>
 
 ---
 
 **ORGANISATION**
-
 
 This repository contains several folders :
   - **scripts** for preprocessing scripts
@@ -20,7 +19,7 @@ This repository contains several folders :
 
 **PREPROCESSING**
 
-Raw fastq files accessible at [GEOblabla]() were preprocessed with [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/), [fastp](https://pmc.ncbi.nlm.nih.gov/articles/PMC6129281/), [STAR](https://pmc.ncbi.nlm.nih.gov/articles/PMC4631051/) and [featureCounts](https://pubmed.ncbi.nlm.nih.gov/24227677/).
+Raw fastq files accessible at [GSE334110](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334110) were preprocessed with [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/), [fastp](https://pmc.ncbi.nlm.nih.gov/articles/PMC6129281/), [STAR](https://pmc.ncbi.nlm.nih.gov/articles/PMC4631051/) and [featureCounts](https://pubmed.ncbi.nlm.nih.gov/24227677/).
 
 ---
 
